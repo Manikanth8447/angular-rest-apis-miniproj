@@ -1,0 +1,35 @@
+{
+  "users": [
+    {
+      "name": "Rohan Mehta",
+      "email": "rohan@example.com",
+      "isActive": true,
+      "id": "3"
+    },
+    {
+      "id": "4",
+      "name": "Sneha Reddy",
+      "email": "sneha.reddy@example.com",
+      "isActive": true
+    },
+    {
+      "id": "5",
+      "name": "Aditya Rao",
+      "email": "aditya.rao@example.com",
+      "isActive": false
+    },
+    {
+      "name": "Amit Badhana",
+      "email": "amit@gmail.com",
+      "isActive": false,
+      "id": "9Rfinx41e9E"
+    },
+    {
+      "name": "Aarav Sharma",
+      "email": "aarav@example.com",
+      "isActive": true,
+      "id": "yFSIxx4v01E"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
